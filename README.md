@@ -1,4 +1,4 @@
-Basys 3 XADC Voltage Monitor
+Implementation of XADC in FPGA BASYS3 Board
 
 Project Overview
 <br>
