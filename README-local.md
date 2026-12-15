@@ -1,8 +1,6 @@
-\# Basys 3 XADC Voltage Monitor
+Basys 3 XADC Voltage Monitor
 
-
-
-\## Project Overview
+Project Overview
 
 This project implements analog voltage measurement using the Xilinx XADC (Analog-to-Digital Converter) available on the Basys 3 FPGA development board.
 
