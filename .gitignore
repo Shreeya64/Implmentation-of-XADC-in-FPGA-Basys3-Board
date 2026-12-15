@@ -1,0 +1,15 @@
+# Vivado temporary files
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+
+# Generated directories
+.Xil/
+.cache/
+.runs/
+.gen/
+.hw/
+.ip_user_files/
+.sim/
