@@ -6,7 +6,7 @@ This project implements analog voltage measurement using the Xilinx XADC (Analog
 
 ## Hardware Platform
 - FPGA Board: Digilent Basys 3
-- Development Tool: Xilinx Vivado
+- Development Tool: AMD Vivado
 - Hardware Description Language: Verilog HDL
 
 ## Repository Structure
